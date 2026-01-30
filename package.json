@@ -1,0 +1,11 @@
+{
+  "name": "college-test",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm --prefix server install && npm --prefix server run build",
+    "start": "node server/dist/index.js",
+    "start:server": "npm --prefix server start",
+    "dev:server": "npm --prefix server run dev"
+  }
+}
